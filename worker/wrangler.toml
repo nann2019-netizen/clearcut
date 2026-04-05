@@ -1,0 +1,6 @@
+name = "clearcut-worker"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+# 部署后请通过以下命令设置 API Key（不要硬编码！）
+# npx wrangler secret put REMOVE_BG_API_KEY
